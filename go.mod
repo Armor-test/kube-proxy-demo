@@ -1,10 +1,10 @@
 module github.com/Armor-test/kube-proxy-demo
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/opencontainers/runc v1.1.3
-	golang.org/x/net v0.3.1-0.20221206200815-1e63c2f08a10
+	golang.org/x/net v0.55.0
 )
 
 require (
@@ -23,7 +23,7 @@ require (
 	github.com/syndtr/gocapability v0.0.0-20200815063812-42c35b437635 // indirect
 	github.com/vishvananda/netlink v1.1.0 // indirect
 	github.com/vishvananda/netns v0.0.0-20191106174202-0a2b9b5464df // indirect
-	golang.org/x/sys v0.3.0 // indirect
-	golang.org/x/text v0.5.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/protobuf v1.27.1 // indirect
 )
